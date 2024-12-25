@@ -10,29 +10,35 @@ But I digress. Let's dive in to what SIRE is capable of.
 |  Table of Contents |
 ----------------------
 
-Reporting an Incident
-Login
-- User Roles
- - First Login and Setup for Privileged Roles
-   - Security Questions Setup
-   - Multi-Factor Authentication
- - First Login and Setup for Reporters
-   - Security Questions Setup
-Dashboards
-- User Dashboard
-- Responder Dashboard
-- Manager Dashboard
-Analytics
-Incidents
-- Viewing Incident List
-  - Viewing Individual Incidents
-    - Adding Work Notes
-- Claiming ownership of an Incident (Assign To Me)
-Admin Panel
-- User Management
-  - Adding a User
-  - Editing a User
-  - Deleting a User
-- Incident Management
-  - Modifying an Incident
-  - Deleting an Incident
+[Reporting an Incident](https://github.com/jpjjennings/SireApp/wiki/Reporting-an-Incident)
+
+[Login](https://github.com/jpjjennings/SireApp/wiki/Login)
+- [User Roles](https://github.com/jpjjennings/SireApp/wiki/User-Roles#user-roles)
+ - [First Login and Setup for Privileged Roles](https://github.com/jpjjennings/SireApp/wiki/User-Roles#administrator-manager-and-responder)
+   - [Security Questions Setup](https://github.com/jpjjennings/SireApp/wiki/User-Roles#security-questions-setup)
+   - [Multi-Factor Authentication](https://github.com/jpjjennings/SireApp/wiki/User-Roles#multi-factor-authentication)
+ - [First Login and Setup for Reporters](https://github.com/jpjjennings/SireApp/wiki/User-Roles#reporter)
+   - [Security Questions Setup](https://github.com/jpjjennings/SireApp/wiki/User-Roles#security-questions-setup-1)
+
+[Dashboards](https://github.com/jpjjennings/SireApp/wiki/Dashboards)
+- [User Dashboard](https://github.com/jpjjennings/SireApp/wiki/Dashboards#user-dashboard)
+- [Responder Dashboard](https://github.com/jpjjennings/SireApp/wiki/Dashboards#responder-dashboard)
+- [Manager Dashboard](https://github.com/jpjjennings/SireApp/wiki/Dashboards#manager-dashboard)
+
+[Analytics](https://github.com/jpjjennings/SireApp/wiki/Analytics)
+
+[Incidents](https://github.com/jpjjennings/SireApp/wiki/Incidents)
+- [Viewing Incident List](https://github.com/jpjjennings/SireApp/wiki/Incidents#incident-list)
+  - [Viewing Individual Incidents](https://github.com/jpjjennings/SireApp/wiki/Incidents#viewing-an-individual-incident)
+    - [Adding Work Notes](https://github.com/jpjjennings/SireApp/wiki/Incidents#adding-work-notes)
+- [Claiming ownership of an Incident (Assign To Me)](https://github.com/jpjjennings/SireApp/wiki/Incidents#assigning-an-incident)
+  - [Unassigning an Incident](https://github.com/jpjjennings/SireApp/wiki/Incidents#unassigning-an-incident)
+
+[Admin Panel](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel)
+- [User Management](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#user-management)
+  - [Adding a User](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#adding-a-user)
+  - [Editing a User](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#editing-a-user)
+  - [Deleting a User](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#deleting-a-user)
+- [Incident Management](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#incident-management)
+  - [Modifying an Incident](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#modifying-an-incident)
+  - [Deleting an Incident](https://github.com/jpjjennings/SireApp/wiki/Admin-Panel#deleting-an-incident)
