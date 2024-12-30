@@ -5,6 +5,15 @@ This wiki serves as a user guide for my Incident Management application named SI
 
 But I digress. Let's dive in to what SIRE is capable of.
 
+If you wish to explore a test environment of SIRE, one is available at: [https://sireapp.sammie.ie](https://sireapp.sammie.ie).
+
+A test user account has been created with which you can login:
+
+Username:  testuser
+
+Password:  FdrG1GK5UawIWgKrcUmE5A
+
+
 
 ----------------------
 |  Table of Contents |
