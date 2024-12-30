@@ -18,8 +18,8 @@ A test user account has been created with which you can login:
 
 
 
-----------------------
-|  Table of Contents |
+
+## Table of Contents
 ----------------------
 
 [Reporting an Incident](https://github.com/jpjjennings/SireApp/wiki/Reporting-an-Incident)
