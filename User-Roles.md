@@ -82,6 +82,6 @@ _What is your dream travel destination?_
 
 Once you have chosen your questions and input your answer, you should click on 'Save Changes'. If successful, you should see the following screen:
 
-![image](https://github.com/user-attachments/assets/60a72546-5d64-4a19-a793-27eb5b199397)
+![image](https://github.com/user-attachments/assets/31e25d8d-ef93-450d-8f13-6784a7cd62cd)
 
 **Note that the above screenshot says: 'Security Questions set up successfully!'**
