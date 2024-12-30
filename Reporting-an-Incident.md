@@ -1,6 +1,6 @@
 Whilst writing the SIRE application, I always held the values that it should be accessible and easy to use. As such, reporting an incident should be the number one priority, and therefore no obstacles should stop one from making their report.
 
-Therefore, it is important to note that in order to report an incident in SIRE, one **is not** required to be logged in to the application.
+Therefore, it is important to note that in order to report an incident in SIRE, one **IS NOT** required to be logged in to the application.
 
 Reporting an incident is available from almost all screens within the application, including the splash screen:
 
