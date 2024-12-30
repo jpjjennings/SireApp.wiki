@@ -8,4 +8,4 @@ Once clicking the 'Login' button you will be greeted with the login screen:
 
 Here you should enter the Username and Password you have been provided. If you have forgotten your password, you may click 'Forgot Password' to attempt to reset it.
 
-Upon successfully entering your username and password, one of several scenarios will occur depending on your User Role.
+Upon successfully entering your username and password, one of several scenarios will occur depending on your [User Role](https://github.com/jpjjennings/SireApp/wiki/User-Roles).
