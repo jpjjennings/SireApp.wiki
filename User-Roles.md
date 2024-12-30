@@ -84,4 +84,4 @@ Once you have chosen your questions and input your answer, you should click on '
 
 ![image](https://github.com/user-attachments/assets/31e25d8d-ef93-450d-8f13-6784a7cd62cd)
 
-**Note that the above screenshot says: 'Security Questions set up successfully!'**
+**Note that the above screenshot says: _'MFA set up completed successfully!'_ however if you are a Reporter, you will not see this message.**
