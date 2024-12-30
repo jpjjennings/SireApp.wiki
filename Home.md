@@ -9,9 +9,9 @@ If you wish to explore a test environment of SIRE, one is available at: [https:/
 
 A test user account has been created with which you can login:
 
-Username:  testuser
+**Username:**  `testuser`
 
-Password:  FdrG1GK5UawIWgKrcUmE5A
+**Password:**  `FdrG1GK5UawIWgKrcUmE5A`
 
 
 
