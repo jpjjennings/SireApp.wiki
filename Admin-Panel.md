@@ -94,6 +94,15 @@ Once deletion has been successful, they will see a message on the Manage Users s
 
 # Incident Management
 
+After clicking on 'Manage Incidents' from within the Admin Panel, you will be greeted with this screen:
+
+![image](https://github.com/user-attachments/assets/9b147bb6-0413-4fbb-97a7-65974d6ff0a5)
+
+Here at a glance you can see information about each incident: The Incident ID, Incident Title, Description, Category, Severity, Status, Assigned To, Created Timestamp and Updated Timestamp. You will also see several options which can differ depending on your User Role. The below graphic gives an idea of what options you should expect to see based on your User Role.
+
+![image](https://github.com/user-attachments/assets/46df1682-1292-4423-933b-a0b75021a1f4)
+
+
 ## Modifying an Incident
 
 ## Deleting an Incident
