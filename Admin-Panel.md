@@ -105,4 +105,56 @@ Here at a glance you can see information about each incident: The Incident ID, I
 
 ## Modifying an Incident
 
+To modify an incident, you should click on 'Edit' in the Actions field of the incident. This will direct you to the screen below:
+
+![image](https://github.com/user-attachments/assets/3b3b7e23-5c60-4f5d-83d8-8f095e63f3fd)
+
+On this screen you have multiple options, but split into two sections: Incident Details and Assignment. Lets focus on Incident Details.
+
+![image](https://github.com/user-attachments/assets/9e15df15-a100-4a45-aedc-6f7ea8863357)
+
+In this section you can edit various details of the Incident such as: Title, Description, Category, Severity and Status. There is also an indicator for 'Is_Urgent'. This is locked and will change based on the Severity level.
+
+Finally when you have made the changes you would like, you should click on the 'Update Incident' button.
+
+If for any reason you wish to discard your changes, you should click the 'Cancel' button at the bottom of the screen.
+
+The second section on this screen relates to User Assignment for the specific incident. This is a space that allows both 'Administrators' and 'Managers' to manually assign a Responder to the incident. Upon doing so, the Responder will receive an e-mail notification advising them to well, respond.
+
+To do this, the privileged user will select a user from the dropdown menu like so:
+
+![image](https://github.com/user-attachments/assets/1a7e59a9-d017-4f72-81c1-1bb9722e9137)
+
+And once done, they will click on 'Assign User'
+
+![image](https://github.com/user-attachments/assets/06460636-e636-4e6f-bc57-bc1ee2288564)
+
+If assignment has been successful, they will see the following:
+
+![image](https://github.com/user-attachments/assets/c93f3af5-a604-482f-8be3-74f3f601ff18)
+
+And on the Incident List screen, the users name will be listed in the Assigned_To field like so:
+
+![image](https://github.com/user-attachments/assets/f18db14c-e1f5-4bc8-b3ab-57731fcaeb59)
+
+### Un-assigning a User
+
+Each incident carries a max-assigned user limit of 3 users. Therefore if an incident requires a responders attention, but there are already 3x assigned responders, neither the 'Assign-To-Me' or the manual assignment functions will work. In order to rectify this, a Manager or an Administrator would be required to unassign a responder.
+
+They can do this from the 'Manage Incidents' screen by clicking on the 'Unassign User' button in the actions menu, as seen below.
+
+![image](https://github.com/user-attachments/assets/21330239-55bb-410e-87fe-28e7d9a3e88f)
+
+This will then open a new screen:
+
+![image](https://github.com/user-attachments/assets/44316d32-465e-4cda-be6f-f182ba0fe6e9)
+
+Where they can choose the user to unassign from the dropdown, and once finished click 'Unassign User'. If successful they should then see the following screen:
+
+![image](https://github.com/user-attachments/assets/970362d7-5f17-45a8-8ae4-11ee6cd5fcc1)
+
+Note that the message 'User 'brhughes' has been unassigned from the incident.' appears, and the username 'brhughes' has been removed from the assigned to field.
+
+
+
 ## Deleting an Incident
