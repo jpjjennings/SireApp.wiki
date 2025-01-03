@@ -158,3 +158,16 @@ Note that the message 'User 'brhughes' has been unassigned from the incident.' a
 
 
 ## Deleting an Incident
+
+In order to delete an incident, the user **must** hold the 'Administrator' role. This is to ensure data integrity. To delete an incident, the user would select the 'Delete' button shown in the actions menu to the right of the incident, as shown below:
+
+![image](https://github.com/user-attachments/assets/091a73f5-0b89-4ad1-acfc-596097d730f5)
+
+Upon doing this, the user will be prompted to enter a six-digit OTP from their authenticator app, which will prevent incidents from being deleted erroneously. Once the six digit OTP has been entered, the user can then click on the 'Confirm Deletion' button.
+
+![image](https://github.com/user-attachments/assets/ca6b764d-42d0-4de9-bc29-3396f4c3926f)
+
+If the incident was successfully deleted, the user will see the following screen with the message 'Incident deleted successfully':
+
+![image](https://github.com/user-attachments/assets/8492b2cf-0aee-4ebd-880b-5155d5d6980b)
+
